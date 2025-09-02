@@ -1,3 +1,5 @@
+![PhotoBanana Logo](logo-color.png)
+
 # PhotoBanana
 
 [![Website](https://img.shields.io/badge/Website-photobanana.art-blue)](https://www.photobanana.art)
